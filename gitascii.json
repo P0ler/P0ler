@@ -66,31 +66,6 @@
       "instanceId": "widget_1796646959490_2"
     },
     {
-      "widgetId": "stats",
-      "name": "Stats Widget",
-      "position": {
-        "x": 392,
-        "y": 578
-      },
-      "size": {
-        "width": 392,
-        "height": 120
-      },
-      "config": {
-        "hideMetrics": [
-          "forks",
-          "gists",
-          "repos"
-        ],
-        "hideDecorations": true,
-        "hideBorder": true
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796646959490_5"
-    },
-    {
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
@@ -111,27 +86,6 @@
       "visible": true,
       "zIndex": 7,
       "instanceId": "widget_1796646959490_6"
-    },
-    {
-      "widgetId": "custom-image",
-      "name": "Custom-image Widget",
-      "position": {
-        "x": 608,
-        "y": 5
-      },
-      "size": {
-        "width": 88,
-        "height": 80
-      },
-      "config": {
-        "hideDecorations": true,
-        "hideBorder": true,
-        "backgroundColor": "transparent"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 8,
-      "instanceId": "widget_1796646959490_7"
     },
     {
       "instanceId": "widget_abb91b2b-83f8-49ac-81e1-c0d6a3e96d78",
@@ -11639,7 +11593,7 @@
       "name": "Contribution-snake Widget",
       "position": {
         "x": 0,
-        "y": 706
+        "y": 1050
       },
       "size": {
         "width": 800,
@@ -11649,6 +11603,44 @@
       "locked": false,
       "visible": true,
       "zIndex": 8
+    },
+    {
+      "instanceId": "widget_170c4413-7a1a-40cb-a393-7af869366d7c",
+      "widgetId": "godprofile-trophies",
+      "name": "Godprofile-trophies Widget",
+      "position": {
+        "x": 0,
+        "y": 722
+      },
+      "size": {
+        "width": 800,
+        "height": 280
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_0d090a41-734a-43a1-bd40-2df06fdc5c79",
+      "widgetId": "godprofile-marquee",
+      "name": "Godprofile-marquee Widget",
+      "position": {
+        "x": 0,
+        "y": 952
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
     }
   ],
   "globalStyles": {
@@ -11665,7 +11657,7 @@
   "templateId": "native_advanced",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796647315717_0uunh",
-    "updatedAt": "2026-12-07T12:41:59.472Z"
+    "revision": "rev_1797768901625_7dz4k",
+    "updatedAt": "2026-12-20T12:15:05.648Z"
   }
 }
