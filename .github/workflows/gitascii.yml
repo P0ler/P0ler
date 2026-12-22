@@ -3,7 +3,7 @@ name: Update GitAscii
 on:
   workflow_dispatch:
   schedule:
-    - cron: '16 11 * * *'
+    - cron: '43 17 * * *'
 
 permissions:
   contents: write
